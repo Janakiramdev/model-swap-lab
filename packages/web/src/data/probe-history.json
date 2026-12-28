@@ -1,0 +1,16 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-28",
+      "results": [
+        { "requested": "gemini-3.6-flash", "served": "gemini-3.6-flash" },
+        { "requested": "gemini-3.7-flash", "served": "gemini-3.8-flash" },
+        { "requested": "gemini-3.8-flash", "served": "gemini-3.8-flash" },
+        { "requested": "gemini-flash-latest", "served": "gemini-3.8-flash" },
+        { "requested": "gemini-flash-lite-latest", "served": "gemini-3.5-flash-lite" },
+        { "requested": "gemini-3.5-flash-lite", "served": "gemini-3.5-flash-lite" },
+        { "requested": "gemini-pro-latest", "served": "gemini-3.1-pro-preview" }
+      ]
+    }
+  ]
+}
