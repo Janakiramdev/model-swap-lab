@@ -1,0 +1,18 @@
+{
+  "name": "model-swap-lab",
+  "private": true,
+  "author": "JanakiRam",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "hello": "tsx --env-file=.env packages/cli/src/hello.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

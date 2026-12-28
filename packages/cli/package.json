@@ -1,0 +1,6 @@
+{
+  "name": "@model-swap-lab/cli",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@model-swap-lab/core": "*" }
+}
