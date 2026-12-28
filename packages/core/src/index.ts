@@ -9,3 +9,5 @@ export async function askOnce(apiKey: string, model: string, prompt: string) {
         usage: response.usageMetadata,
     };
 }
+
+export { runAgent, type AgentRun, type AgentStep } from "./agent";
