@@ -8,6 +8,7 @@
   ],
   "scripts": {
     "hello": "tsx --env-file=.env packages/cli/src/hello.ts",
+    "models": "tsx --env-file=.env packages/cli/src/models.ts",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
